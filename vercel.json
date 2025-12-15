@@ -1,0 +1,14 @@
+{
+  "builds": [
+    {
+      "src": "fastapi_app/app.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "fastapi_app/app.py"
+    }
+  ]
+}
