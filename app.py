@@ -299,15 +299,15 @@ async def chat(request: AgentRequest):
             session_id=session_id
         )
 
-if __name__ == "__main__":
-    import uvicorn
-    # Use environment variables for host and port configuration
-    port = int(os.getenv("PORT", 8000))
-    host = os.getenv("HOST", "0.0.0.0")
-    reload = os.getenv("RELOAD", "false").lower() == "true"
+# if __name__ == "__main__":
+#     import uvicorn
+#     # Use environment variables for host and port configuration
+#     port = int(os.getenv("PORT", 8000))
+#     host = os.getenv("HOST", "0.0.0.0")
+#     reload = os.getenv("RELOAD", "false").lower() == "true"
 
-    logger.info(f"Starting FastAPI server on {host}:{port}")
-    logger.info(f"Environment: {os.getenv('ENVIRONMENT', 'development')}")
-    logger.info(f"Allowed CORS origins: {allowed_origins_list}")
+#     logger.info(f"Starting FastAPI server on {host}:{port}")
+#     logger.info(f"Environment: {os.getenv('ENVIRONMENT', 'development')}")
+#     logger.info(f"Allowed CORS origins: {allowed_origins_list}")
 
-    uvicorn.run(app, host=host, port=port, reload=reload)
+#     uvicorn.run(app, host=host, port=port, reload=reload)
