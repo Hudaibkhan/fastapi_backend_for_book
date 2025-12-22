@@ -40,7 +40,13 @@ allowed_origins_list = [origin.strip() for origin in ALLOWED_ORIGINS.split(",")]
 # Add CORS middleware with environment-based configuration
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=allowed_origins_list,
+    # allow_origins=allowed_origins_list,
+    allow_origins=[
+        "http://localhost:3000",
+        "http://localhost:3001",
+        "http://localhost:3002",
+        "https://physical-ai-and-humanoid-robotics-t-lake.vercel.app",
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
